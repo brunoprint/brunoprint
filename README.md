@@ -132,7 +132,7 @@ Página web criada para testar capacidade de codificação e criatividade.
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=brunoprint&hide_border=true&background=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Sequência de contribuições de brunoprint" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=brunoprint&locale=pt_BR&hide_border=true&background=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Sequência de contribuições de brunoprint" height="165"/>
 
 <br/><br/>
 
