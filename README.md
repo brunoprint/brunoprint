@@ -123,7 +123,6 @@ Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Soft
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=brunoprint&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Estatísticas do GitHub de brunoprint" height="165"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=brunoprint&hide_border=true&background=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Sequência de contribuições de brunoprint" height="165"/>
 
 <br/><br/>
