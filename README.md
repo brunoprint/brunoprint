@@ -38,6 +38,12 @@ Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Soft
 
 <img align="right" src="assets/projetos.png" alt="Bonsai de pinheiro em nanquim preto e branco" width="260"/>
 
+<a href="https://github.com/brunoprint/perfil-github-kit"><img src="https://img.shields.io/badge/PERFIL%20GITHUB%20KIT-000000?style=for-the-badge&logo=github&logoColor=white" alt="Perfil GitHub Kit"/></a>
+&nbsp; Kit open source em português para personalizar perfis do GitHub: 93+ badges, textos animados, cards dinâmicos, contadores, ícones de skills, guia de achievements e template completo — tudo copiar e colar. 
+`Markdown · HTML · Shields.io`
+
+<br>
+
 <a href="https://github.com/AlexWilliam18/SGCB"><img src="https://img.shields.io/badge/SGCB-000000?style=for-the-badge&logo=github&logoColor=white" alt="SGCB"/></a>
 &nbsp; 
 Sistema de gerenciamento de locação de contêineres e equipamentos da **Casas Barretto** — Projeto Integrador do 2º semestre, feito em equipe a partir de visitas e entrevistas com a empresa. <br>
