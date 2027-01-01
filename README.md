@@ -1,133 +1,142 @@
-<!-- ====================== -->
-<!--         BANNER         -->
-<!-- ====================== -->
+<div align="center">
 
-<div data-importer="border">
+<img src="assets/banner.png" alt="Banner" width="100%"/>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=true&text=Bruno%20Gabriel%20Ribeiro%20dos%20Santos&fontSize=40&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=fadeIn&desc=Estudante%20de%20DSM&descSize=20&descAlign=50&descAlignY=85&textBg=false&color=8800ff"  />
-  
+<br/>
+
+<img src="https://img.shields.io/github/stars/brunoprint?style=flat-square&logo=github&label=ESTRELAS&color=000000&labelColor=000000" alt="Stars"/>
+&nbsp;
+<img src="https://img.shields.io/github/followers/brunoprint?style=flat-square&logo=github&label=SEGUIDORES&color=000000&labelColor=000000" alt="Followers"/>
+&nbsp;
+<img src="https://img.shields.io/badge/ITAPIRA%2C%20SP-BRASIL-000000?style=flat-square&logo=googlemaps&logoColor=white" alt="Itapira, SP — Brasil"/>
+
 </div>
 
-<br>
+---
 
-<!-- ====================== -->
-<!--      APRESENTAÇÃO      -->
-<!-- ====================== -->
+<h2 align="center">Sobre mim</h2>
 
-<h1 align="center"> 
-Olá, eu sou o Bruno! 
-</h1>
+<table>
+<tr>
+<td width="38%" align="center">
+<img src="assets/sobre.png" alt="Carpa koi em nanquim preto e branco" width="260"/>
+</td>
+<td width="62%">
 
-<h3 align="center">
-Desenvolvedor de Software | Desenvolvedor de Software Multiplataforma
-</h3>
+### Olá, eu sou o Bruno!
 
-<br>
+Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Software Multiplataforma (DSM)** na **Fatec Itapira** desde 2026, com uma obsessão nada saudável por temas dark minimalistas. De dia, estudo modelagem de dados, SQL, BPMN, UML e C. De noite, construo aplicações web full-stack com **PHP + MySQL** — sistemas de gestão para empresas reais, do levantamento de requisitos com o cliente até a entrega. Quando não estou codando, estou imprimindo peças em 3D, desenhando pixel art ou platinando algum soulslike.
+
+- 🎓 **Formação:** DSM — Fatec Itapira (Centro Paula Souza)
+- 💻 **Foco:** desenvolvimento web full-stack · PHP · MySQL · JavaScript
+- 🌐 **Idiomas:** Português (PT-BR) · Inglês
+- 🤝 **Soft skills:** trabalho em equipe · apresentações · comunicação · documentação · resolução de problemas
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">Projetos em destaque</h2>
+
+<table>
+<tr>
+<td width="72%">
+
+<a href="https://github.com/AlexWilliam18/SGCB"><img src="https://img.shields.io/badge/SGCB-000000?style=for-the-badge&logo=github&logoColor=white" alt="SGCB"/></a>
+&nbsp; Sistema de gerenciamento de locação de contêineres e equipamentos da **Casas Barretto** — Projeto Integrador do 2º semestre, feito em equipe a partir de visitas e entrevistas com a empresa. `HTML · CSS · JavaScript · PHP · MySQL`
+
+<br/><br/>
+
+<a href="https://github.com/brunoprint/GoraGO"><img src="https://img.shields.io/badge/GORAGO-000000?style=for-the-badge&logo=github&logoColor=white" alt="GoraGo"/></a>
+&nbsp; Plataforma de vagas de estágio e emprego — Projeto Integrador do 1º semestre. `HTML · CSS · JavaScript`
+
+<br/><br/>
+
+<a href="https://github.com/brunoprint/p2-dw1"><img src="https://img.shields.io/badge/VOLTA%20AO%20MUNDO%3A%20CHILE-000000?style=for-the-badge&logo=github&logoColor=white" alt="Volta ao Mundo: Chile"/></a>
+&nbsp; Página web criada para testar capacidade de codificação e criatividade. `HTML · CSS`
+
+</td>
+<td width="28%" align="center">
+<img src="assets/projetos.png" alt="Bonsai de pinheiro em nanquim preto e branco" width="220"/>
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">Tecnologias e ferramentas</h2>
+
+<div align="left">
+
+**Front-end**
+
+<img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+<img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
+
+**Back-end**
+
+<img src="https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+<img src="https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=white" alt="C"/>
+<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+
+**Banco de dados**
+
+<img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+
+**Ferramentas**
+
+<img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/VS%20Code-000000?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+<img src="https://img.shields.io/badge/Visual%20Studio-000000?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio"/>
+<img src="https://img.shields.io/badge/Trello-000000?style=flat-square&logo=trello&logoColor=white" alt="Trello"/>
+
+**Design**
+
+<img src="https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
+<img src="https://img.shields.io/badge/Canva-000000?style=flat-square&logo=canva&logoColor=white" alt="Canva"/>
+<img src="https://img.shields.io/badge/Krita-000000?style=flat-square&logo=krita&logoColor=white" alt="Krita"/>
+
+**Sistemas & Virtualização**
+
+<img src="https://img.shields.io/badge/Windows-000000?style=flat-square&logo=windows&logoColor=white" alt="Windows"/>
+<img src="https://img.shields.io/badge/VirtualBox-000000?style=flat-square&logo=virtualbox&logoColor=white" alt="VirtualBox"/>
+
+**Inteligência Artificial**
+
+<img src="https://img.shields.io/badge/ChatGPT-000000?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT"/>
+<img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
+<img src="https://img.shields.io/badge/Gemini-000000?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+
+</div>
+
+---
+
+<h2 align="center">Contato</h2>
 
 <div align="center">
 
-<a href="https://br.linkedin.com/in/bruno-gabriel-ribeiro-dos-santos-690031375"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  &nbsp;&nbsp;
-<a href="mailto:brunogabrielribeirodossantos@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  &nbsp;&nbsp;
-  
+<a href="https://github.com/brunoprint"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+&nbsp;
+<a href="https://br.linkedin.com/in/bruno-gabriel-ribeiro-dos-santos-690031375"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+&nbsp;
+<a href="mailto:brunogabrielribeirodossantos@gmail.com"><img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+
 </div>
 
+<br/>
 
+> Programar é transformar café em código — e código em novos problemas.
 
-<!-- ====================== -->
-<!--      COMPETENCIAS      -->
-<!-- ====================== -->
-
-
-## Competências em Ferramentas e Linguagens: ##
-
-**Linguagens**
-<div align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="html5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="css3" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="php" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="c" style="height:20px;"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="python" />
-</div>
-
-**Frameworks & Banco de dados**
-<div align="left">
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="mysql" />
-</div>
-
-**Sistemas Operacionais & Virtualização**
-
-<div align="left"> 
-    <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="windows" /> 
-    <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white"alt="virtualbox"> 
-</div>
-
-**Ferramentas**
-<div align="left">
-    <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="git" />
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="github" />
-    <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="vscode" />
-    <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" alt="visualstudio" />
-    <img src="https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white" alt="trello" />
-</div>
-
-**Design**
-<div align="left">
-    <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="figma" />
-    <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="canva" />
-    <img src="https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B" alt="krita" style="height:20px;"/>
-</div>
-
-**Inteligência Artificial**
-<div align="left">
-    <img src="https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white" alt="chatgpt" />
-    <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="github copilot" />
-    <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="gemini" />
-</div>
-
-<br><br>
-
-<!-- ====================== -->
-<!--      HABILIDADES       -->
-<!-- ====================== -->
-
-## Habilidades de Comunicação e Trabalho em Equipe: ##
-
-<ul>
-  <li>Trabalho em Equipe;
-  
-  <li> Apresentações;
-  
-  <li> Comunicação;
-  
-  <li> Documentação;
-  
-  <li> Resolução de Problemas;
- </ul>
- 
-<!-- ====================== -->
-<!--        IDIOMAS         -->
-<!-- ====================== -->
-
-## Idiomas: ##
-<ul>
-  <li> <img height="10" src="https://upload.wikimedia.org/wikipedia/commons/0/05/Flag_of_Brazil.svg"> Português (PT-BR);
-  
-  <li> <img height="9" src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/3840px-Flag_of_the_United_States.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"> Inglês;
-</ul>
-
-<!-- ====================== -->
-<!--        PROJETOS        -->
-<!-- ====================== -->
-
-## Projetos em Destaque ##
-
-| Projeto | Descrição | Tecnologías | Link |
-| --- | --- | --- | --- |
-| Volta ao Mundo: Chile | Projeto Volta ao Mundo: Chile - Criação de página web com HTML e CSS para testar capacidade de codificação e criatividade. | HTML5/CSS3 | <a href="https://github.com/brunoprint/p2-dw1"> <b>🔗 Ver projeto →</b></a> |
-| GoraGo | Projeto Integrador 1º Semestre- 2026/Fatec-Itapira - Criação de plataforma de vagas de estágio e emprego. | HTML5/CSS3/JavaScript | <a href="https://github.com/brunoprint/GoraGO"><b>🔗 Ver projeto →</b></a> |
-| SGCB | Projeto Integrador 2º Semestre- 2026/Fatec-itapia - Sistema de gerenciamento de locação de contêineres Barreto (Casas Barreto) | HTML5/CSS3/JavaScript/PHP/MySQL | <a href="https://github.com/AlexWilliam18/SGCB"><b>🔗 Ver projeto →</b></a> |
-| BEMFA Developers | Projeto próprio sobre a equipe dos projetos da faculdade denominado BEMFA | HTML5/CSS3 | Ver repositório
 ---
 
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=brunoprint&theme=github-dark&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=30363d&title_color=ffffff&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" alt="Gráfico de contribuições de brunoprint" width="100%"/>
+
+<sub>Eixo vertical: número de contribuições por dia · Eixo horizontal: dias do período</sub>
+
+</div>
