@@ -40,27 +40,21 @@ Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Soft
 
 <a href="https://github.com/AlexWilliam18/SGCB"><img src="https://img.shields.io/badge/SGCB-000000?style=for-the-badge&logo=github&logoColor=white" alt="SGCB"/></a>
 &nbsp; 
-
 Sistema de gerenciamento de locação de contêineres e equipamentos da **Casas Barretto** — Projeto Integrador do 2º semestre, feito em equipe a partir de visitas e entrevistas com a empresa. 
-
 `HTML · CSS · JavaScript · PHP · MySQL`
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/brunoprint/GoraGO"><img src="https://img.shields.io/badge/GORAGO-000000?style=for-the-badge&logo=github&logoColor=white" alt="GoraGo"/></a>
 &nbsp; 
-
 Plataforma de vagas de estágio e emprego — Projeto Integrador do 1º semestre. 
-
 `HTML · CSS · JavaScript`
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/brunoprint/p2-dw1"><img src="https://img.shields.io/badge/VOLTA%20AO%20MUNDO%3A%20CHILE-000000?style=for-the-badge&logo=github&logoColor=white" alt="Volta ao Mundo: Chile"/></a>
 &nbsp; 
-
 Página web criada para testar capacidade de codificação e criatividade.
-
 `HTML · CSS`
 
 <br clear="right"/>
