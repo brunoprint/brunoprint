@@ -16,12 +16,7 @@
 
 <h2 align="center">Sobre mim</h2>
 
-<table>
-<tr>
-<td width="38%" align="center">
-<img src="assets/sobre.png" alt="Carpa koi em nanquim preto e branco" width="260"/>
-</td>
-<td width="62%">
+<img align="left" src="assets/sobre.png" alt="Carpa koi em nanquim preto e branco" width="260"/>
 
 ### Olá, eu sou o Bruno!
 
@@ -32,17 +27,13 @@ Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Soft
 - 🌐 **Idiomas:** Português (PT-BR) · Inglês
 - 🤝 **Soft skills:** trabalho em equipe · apresentações · comunicação · documentação · resolução de problemas
 
-</td>
-</tr>
-</table>
+<br clear="left"/>
 
 ---
 
 <h2 align="center">Projetos em destaque</h2>
 
-<table>
-<tr>
-<td width="72%">
+<img align="right" src="assets/projetos.png" alt="Bonsai de pinheiro em nanquim preto e branco" width="220"/>
 
 <a href="https://github.com/AlexWilliam18/SGCB"><img src="https://img.shields.io/badge/SGCB-000000?style=for-the-badge&logo=github&logoColor=white" alt="SGCB"/></a>
 &nbsp; Sistema de gerenciamento de locação de contêineres e equipamentos da **Casas Barretto** — Projeto Integrador do 2º semestre, feito em equipe a partir de visitas e entrevistas com a empresa. `HTML · CSS · JavaScript · PHP · MySQL`
@@ -57,12 +48,7 @@ Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Soft
 <a href="https://github.com/brunoprint/p2-dw1"><img src="https://img.shields.io/badge/VOLTA%20AO%20MUNDO%3A%20CHILE-000000?style=for-the-badge&logo=github&logoColor=white" alt="Volta ao Mundo: Chile"/></a>
 &nbsp; Página web criada para testar capacidade de codificação e criatividade. `HTML · CSS`
 
-</td>
-<td width="28%" align="center">
-<img src="assets/projetos.png" alt="Bonsai de pinheiro em nanquim preto e branco" width="220"/>
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 ---
 
@@ -132,6 +118,13 @@ Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Soft
 > Programar é transformar café em código — e código em novos problemas.
 
 ---
+
+<h2 align="center">Contribuições</h2>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=brunoprint&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Estatísticas do GitHub de brunoprint" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=brunoprint&hide_border=true&background=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Sequência de contribuições de brunoprint" height="165"/>
 
 <br/><br/>
 
