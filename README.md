@@ -20,7 +20,7 @@
 
 ### Olá, eu sou o Bruno!
 
-Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Software Multiplataforma (DSM)** na **Fatec Itapira** desde 2026, com uma obsessão nada saudável por temas dark minimalistas. De dia, estudo modelagem de dados, SQL, BPMN, UML e C. De noite, construo aplicações web full-stack com **PHP + MySQL** — sistemas de gestão para empresas reais, do levantamento de requisitos com o cliente até a entrega. Quando não estou codando, estou imprimindo peças em 3D, desenhando pixel art ou platinando algum soulslike.
+Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Software Multiplataforma (DSM)** na **Fatec Itapira** desde 2026, com uma obsessão nada saudável por temas dark minimalistas. De dia, estudo modelagem de dados, SQL, BPMN, UML e C. De noite, construo aplicações web full-stack com **PHP + MySQL** — sistemas de gestão para empresas reais, do levantamento de requisitos com o cliente até a entrega. Quando não estou codando, estou imprimindo peças em 3D ou aprimorando meus conhecimentos em programação.
 
 <br><br>
 <br clear="left"/>
